@@ -1,0 +1,11 @@
+pandas
+numpy
+streamlit
+plotly
+selenium
+webdriver-manager
+beautifulsoup4
+lxml
+python-dateutil
+
+
